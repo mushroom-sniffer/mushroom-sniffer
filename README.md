@@ -23,7 +23,7 @@ https://github.com/user-attachments/assets/e9fa3763-6a1b-4e33-84d0-8620e1f955c5
   <summary>INTERESTS (⁠´•ω•`⁠)！</summary>
   # 
   
-╰┈➤ Skins UK, Adventure Time, Tv Series, Movies, Bands, Cartoons, Yume Nikki, Dungeon Meshi, To Your Eternity, TRUVAMP Stageplays, No.6, MP100, Hikaru no Go, Houseki no Kuni, Funger, GI, R1999, Ranfren, Southpark, Bee n Puppycat, Smiling Friends, JJBA and so on
+╰┈➤ Skins UK, Adventure Time, Tv Series, Movies, Bands, Cartoons, Yume Nikki, Dungeon Meshi, To Your Eternity, TRUVAMP Stageplays, No.6, MP100, Hikaru no Go, Houseki no Kuni, Funger, Tsuritama, GI, R1999, Ranfren, Southpark, Bee n Puppycat, Smiling Friends, JJBA and so on 
 <p align="center">
   <img src="https://64.media.tumblr.com/f0f627aa42b2994bd341af74535e93cd/9307f140e781352d-9f/s2048x3072/1e281482d310ea7c705c46fc193e00059894bfa0.pnj" alt="Project Banner" width="100%">
 </p>
