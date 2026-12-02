@@ -1,5 +1,3 @@
-<img src="https://64.media.tumblr.com/c48e31b24e5ade040a03e6d8e8118db1/ede2ef0866debfa9-b8/s640x960/3b0a5a11779ba45849500354911ad10db652d16b.gifv" width="100%" height="80" alt="Natural"/>
-
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair&size=35&pause=1000&color=FFFFFF&width=1000&lines=Salutation%2C+welcome+to+my+ponytown+introduction+page+%28%E2%81%A0%C2%B4%E2%81%A0%E2%8A%99%E2%81%A0%CF%89%E2%81%A0%E2%8A%99%E2%81%A0%60%E2%81%A0%29%E2%81%A0%EF%BC%81" alt="Typing SVG"/></a>
 <img src="https://64.media.tumblr.com/f8bdebd584ceaf247dd509f68573d443/tumblr_ol1x5rXWIA1vj2b7to2_r1_400.pnj" width="120" height="80" alt="Natural"/><img src="https://64.media.tumblr.com/b8a419df945e53cdb5c9589a61ba26fc/tumblr_ol1x5rXWIA1vj2b7to1_400.pnj" width="120" height="80" alt="Natural"/>
 
@@ -16,7 +14,7 @@ MUST READ:
 
 https://github.com/user-attachments/assets/e9fa3763-6a1b-4e33-84d0-8620e1f955c5
 
-<img src="https://64.media.tumblr.com/e3381fea59ba88bfa6d2538e580272d1/a2d0b25e4c747802-70/s500x750/3273c211f767a16d54199a7e2a37909330f12cc6.gifv" width="20%" height="80" alt="Natural"/>
+<img src="https://64.media.tumblr.com/e3381fea59ba88bfa6d2538e580272d1/a2d0b25e4c747802-70/s500x750/3273c211f767a16d54199a7e2a37909330f12cc6.gifv" width="20%" height="120" alt="Natural"/>
 
 ㅤ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄ㅤ
 <details>
