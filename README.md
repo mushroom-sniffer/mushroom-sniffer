@@ -1,3 +1,5 @@
+<img src="https://64.media.tumblr.com/7dbe2be67659751abf90164a3e1b3801/85d07b12fd50c830-26/s2048x3072/da0117b949d14815eb9e5ed924dfb7451fd46bcf.pnj" width="100%" height="80" alt="Natural"/>
+
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair&size=35&pause=1000&color=FFFFFF&width=1000&lines=Salutation%2C+welcome+to+my+ponytown+introduction+page+%28%E2%81%A0%C2%B4%E2%81%A0%E2%8A%99%E2%81%A0%CF%89%E2%81%A0%E2%8A%99%E2%81%A0%60%E2%81%A0%29%E2%81%A0%EF%BC%81" alt="Typing SVG"/></a>
 <img src="https://64.media.tumblr.com/f8bdebd584ceaf247dd509f68573d443/tumblr_ol1x5rXWIA1vj2b7to2_r1_400.pnj" width="120" height="80" alt="Natural"/><img src="https://64.media.tumblr.com/b8a419df945e53cdb5c9589a61ba26fc/tumblr_ol1x5rXWIA1vj2b7to1_400.pnj" width="120" height="80" alt="Natural"/>
 
@@ -12,13 +14,10 @@ MUST READ:
  
  ╰┈➤ i enjoy watching ppl, to see if there are ponies that are from my fandoms around; afk is when watching movies or studying
 
-
 https://github.com/user-attachments/assets/e9fa3763-6a1b-4e33-84d0-8620e1f955c5
 
 
-
 ㅤ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄ㅤ
-
 <details>
   <summary>INTERESTS (⁠´•ω•`⁠)！</summary>
   # 
