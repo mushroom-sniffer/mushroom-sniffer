@@ -1,4 +1,4 @@
-<img src="https://64.media.tumblr.com/7dbe2be67659751abf90164a3e1b3801/85d07b12fd50c830-26/s2048x3072/da0117b949d14815eb9e5ed924dfb7451fd46bcf.pnj" width="100%" height="80" alt="Natural"/>
+<img src="https://64.media.tumblr.com/c48e31b24e5ade040a03e6d8e8118db1/ede2ef0866debfa9-b8/s640x960/3b0a5a11779ba45849500354911ad10db652d16b.gifv" width="100%" height="80" alt="Natural"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair&size=35&pause=1000&color=FFFFFF&width=1000&lines=Salutation%2C+welcome+to+my+ponytown+introduction+page+%28%E2%81%A0%C2%B4%E2%81%A0%E2%8A%99%E2%81%A0%CF%89%E2%81%A0%E2%8A%99%E2%81%A0%60%E2%81%A0%29%E2%81%A0%EF%BC%81" alt="Typing SVG"/></a>
 <img src="https://64.media.tumblr.com/f8bdebd584ceaf247dd509f68573d443/tumblr_ol1x5rXWIA1vj2b7to2_r1_400.pnj" width="120" height="80" alt="Natural"/><img src="https://64.media.tumblr.com/b8a419df945e53cdb5c9589a61ba26fc/tumblr_ol1x5rXWIA1vj2b7to1_400.pnj" width="120" height="80" alt="Natural"/>
@@ -16,6 +16,7 @@ MUST READ:
 
 https://github.com/user-attachments/assets/e9fa3763-6a1b-4e33-84d0-8620e1f955c5
 
+<img src="https://64.media.tumblr.com/e3381fea59ba88bfa6d2538e580272d1/a2d0b25e4c747802-70/s500x750/3273c211f767a16d54199a7e2a37909330f12cc6.gifv" width="20%" height="80" alt="Natural"/>
 
 ㅤ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄ㅤ
 <details>
@@ -104,11 +105,13 @@ old phos drawing (i just love them)
 <img src="https://64.media.tumblr.com/f69a2c8c50a1f7434fc8130816f7b541/97297f0b2b387de7-0c/s500x750/0600727ad8cf85091c5893eea804ce993f2a6c57.gifv" alt="Alt text description" width="400">
 </details>
 
+
 <p align="center">
   <img src="https://64.media.tumblr.com/923b5c17b9572920bcf3e093e496966c/c4cdb1108df8d1da-78/s1280x1920/209bfd19cfbf4dd8fcedf473820a9f7c7e59dd3d.pnj" alt="do not take without permission" width="100%">
 </p>
 
+<img src="https://64.media.tumblr.com/c48e31b24e5ade040a03e6d8e8118db1/ede2ef0866debfa9-b8/s640x960/3b0a5a11779ba45849500354911ad10db652d16b.gifv" width="100%" height="80" alt="Natural"/>
+
  <img src="https://64.media.tumblr.com/46359c02a656ac67dab7d4603b914919/2892937afd63c936-f7/s100x200/c3dc3572d8858cae1ace17d88c688ebc40898ac6.gifv" width="120" height="80" alt="Natural"/> <img src="https://64.media.tumblr.com/8dea5dbdb497bfeec7c7ecff405840a3/f9a070a222ea603e-ae/s100x200/f2018a38866d08a31eaeecbe9c810bbbb105de17.pnj" width="120" height="80" alt="Natural"/> <img src="https://64.media.tumblr.com/ce786a622a64611a8da60410b8e4a1eb/f9a070a222ea603e-cd/s100x200/2ec3eaee2fe1d943449ad1aa8c7de6b956f4f0a3.pnj" width="120" height="80" alt="Natural"/> <img src="https://64.media.tumblr.com/7f34c15bf08c9dd6b879443bf9543b08/772a6c5f5f7c3182-33/s100x200/57ccd2f1e74cfb1477a01b0888c2424d46fffa6e.gifv" width="120" height="80" alt="Natural"/> <img src="https://64.media.tumblr.com/90ebedb6ecb0340940f0e8a19f386971/97db54b71734978d-93/s100x200/91a8b30abe186003a9ca80af359a6237d720efba.gifv" width="120" height="80" alt="Natural"/> <img src="https://64.media.tumblr.com/ce8b2fe79934509da0ce262ee082a894/18da8bdfad19ebd4-2e/s100x200/ff2eb459fe4b61a9c703c67ab915d90f7422cda7.gifv" width="120" height="80" alt="Natural"/> <img src="https://64.media.tumblr.com/9f7602cee41cef54cffde7052ac62b9b/2392e7c1f6f7c3e5-8e/s100x200/b9e6c9d9854cc5c63659aef5b5d14aabd873d80b.gifv" width="120" height="80" alt="Natural"/> <img src="https://64.media.tumblr.com/7ba9fa1d62fd8b52f1abc680d8b7b7e6/177ed421a9a63b29-9d/s100x200/da74b7dc0788f6c836f78affa42a10796f09a6c2.gifv" width="120" height="80" alt="credit: neosprites on Tumblr"/>
 <img src="https://64.media.tumblr.com/03aeaa063f5de97ccc1aac701998d722/37d5c42e0df41016-52/s100x200/a2799d0c5ded1a8e3938f5bf6e2a11fbfae1ec80.gifv" width="120" height="80" alt="Natural"/> <img src="https://64.media.tumblr.com/101dd1a1a7366c3b9fe351a742adb7e1/9149100137d31344-c8/s100x200/aab2b413262c7a7718ecd2c268ee98a4d26e11d1.gifv" width="120" height="80" alt="Natural"/> <img src="https://64.media.tumblr.com/01afa0537330c334cbe29cbd988d5003/44c6510a03794427-4a/s250x400/7c0e024e543eceec96fa452418b86bac24274086.pnj" width="120" height="80" alt="Natural"/> <img src="https://64.media.tumblr.com/c427577aa4e0ab238d75ed405fb747ff/676ffeb95675960e-92/s250x400/f3a5ddf609eb3eca68df8fe6533c4148e7cbfa8b.gifv" width="120" height="80" alt="Natural"/> <img src="https://64.media.tumblr.com/6cfdc5d9de103277b31ebe7e25179e93/305c3c9f453d61e8-c4/s400x600/c472d5eb30d8493eb9acab56d96dcad97909da8b.pnj" width="120" height="80" alt="Natural"/> <img src="https://64.media.tumblr.com/08ce1fec19ee956bdde52db39cd6dd5d/9cc2955c7d1cc283-ec/s100x200/586a79e0847377917fd9bb2e8f132f7e3bdce3ec.gifv" width="120" height="80" alt="Natural"/>
-<img src="https://64.media.tumblr.com/8c4872038af6d1f36e0ae2605bbb1f1d/efa59677884e5c34-2b/s100x200/d53a2c4024eeab1a9e53dc1640e9d45687e0b1f3.pnj" width="120" height="80" alt="Natural"/>
-
+<img src="https://64.media.tumblr.com/8c4872038af6d1f36e0ae2605bbb1f1d/efa59677884e5c34-2b/s100x200/d53a2c4024eeab1a9e53dc1640e9d45687e0b1f3.pnj" width="120" height="80" alt="Natural"/> <img src="https://64.media.tumblr.com/cd1891cec770ff15eb1d2002b7da8bab/70199db9eea296dd-35/s100x200/febfcd3c939a14788eca347bfca10366db9a9fee.gifv" width="120" height="80" alt="Natural"/>
