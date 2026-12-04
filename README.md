@@ -105,7 +105,7 @@ old phos drawing (i just love them)
 
 
 <p align="center">
-  <img src="https://64.media.tumblr.com/923b5c17b9572920bcf3e093e496966c/c4cdb1108df8d1da-78/s1280x1920/209bfd19cfbf4dd8fcedf473820a9f7c7e59dd3d.pnj" alt="do not take without permission" width="100%">
+  <img src="https://64.media.tumblr.com/89d3b9ca44f245e9b5f912f6b433bd0e/c4cdb1108df8d1da-a0/s1280x1920/12312bd8cf729a71e767bb63a566412f274b153a.pnj" alt="drawn by beingqwea (me). do not take without permission" width="100%">
 </p>
 
 
