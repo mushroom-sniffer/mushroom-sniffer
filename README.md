@@ -14,7 +14,7 @@ MUST READ:
 
 https://github.com/user-attachments/assets/e9fa3763-6a1b-4e33-84d0-8620e1f955c5
 
-<img src="https://64.media.tumblr.com/5f6dcdcf2c4f5664b6ec3c9a520f2cf3/e0ef618f0b29dda5-44/s400x600/f225b1ec253751c9991f006baec2fd9e83e1df0f.pnj" width="20%" height="120" alt="Natural"/>
+<img src="https://64.media.tumblr.com/3af5ad6b31e46abb3e3c818e14e5e669/11213c6c97a38352-17/s250x400/ccabf5f7bab35092cfc411e7541dc4e6f455a760.jpg" width="20%" height="120" alt="Natural"/>
 
 ㅤ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄ㅤ
 <details>
