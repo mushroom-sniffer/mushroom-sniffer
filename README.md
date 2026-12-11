@@ -115,7 +115,7 @@ old phos drawing (i love phos)
 
 
 <p align="center"><details>
-  <summary> <img src="https://64.media.tumblr.com/4da0324ed9780082fa21305daadeb7e7/a0f09256387601b1-fb/s250x400/8c12adb2b37b9a7c78afd2a04f9f6b880b3cc0b3.gifv" width="20%" height="110" alt="Natural"/> CLICK US TO EXPAND YA YA YA (⁠´•ω•`⁠)！ </summary>
+  <summary> <img src="https://64.media.tumblr.com/4da0324ed9780082fa21305daadeb7e7/a0f09256387601b1-fb/s250x400/8c12adb2b37b9a7c78afd2a04f9f6b880b3cc0b3.gifv" width="20%" height="110" alt="Natural"/> CLICK ON THIS TEXT TO EXPAND YA YA YA (⁠´•ω•`⁠)！ </summary>
 
   <img src="https://64.media.tumblr.com/e0eb04c47e045290ba4cb490d31b14ca/cbf296049e4fe675-7b/s640x960/e3d206a4d0d3b5243de5f0081a5e71b2b0a64d1e.gifv" width="100%" height="80" alt="0"/> 
 
