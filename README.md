@@ -1,4 +1,4 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair&size=35&pause=1000&color=FFFFFF&width=1000&lines=Salutation%2C+welcome+to+my+ponytown+introduction+page+%28%E2%81%A0%C2%B4%E2%81%A0%E2%8A%99%E2%81%A0%CF%89%E2%81%A0%E2%8A%99%E2%81%A0%60%E2%81%A0%29%E2%81%A0%EF%BC%81" alt="Typing SVG"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playfair&size=35&pause=1000&color=FFFFFF&width=1000&lines=Salutation%2C+welcome+to+my+introduction+page+%28%E2%81%A0%C2%B4%E2%81%A0%E2%8A%99%E2%81%A0%CF%89%E2%81%A0%E2%8A%99%E2%81%A0%60%E2%81%A0%29%E2%81%A0%EF%BC%81" alt="Typing SVG"/></a>
 <img src="https://64.media.tumblr.com/f8bdebd584ceaf247dd509f68573d443/tumblr_ol1x5rXWIA1vj2b7to2_r1_400.pnj" width="120" height="80" alt="Natural"/><img src="https://64.media.tumblr.com/b8a419df945e53cdb5c9589a61ba26fc/tumblr_ol1x5rXWIA1vj2b7to1_400.pnj" width="120" height="80" alt="Natural"/>
 
 ㅤ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄ㅤ
