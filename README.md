@@ -18,26 +18,30 @@ https://github.com/user-attachments/assets/e9fa3763-6a1b-4e33-84d0-8620e1f955c5
 
  ׅ 𝄂𝄚𝅦𝄚𝄞𝅄
 <p align="center"><details>
-  <summary>＊ INTERESTS (⁠´•ω•`⁠)！</summary>
+  <summary>＊ click here to see mah INTERESTS (⁠´•ω•`⁠)！</summary>
   # 
   
 ╰┈➤ Skins UK, Adventure Time, Tv Series, Movies, Bands, Cartoons, Yume Nikki, Dungeon Meshi, To Your Eternity, TRUVAMP Stageplays, No.6, MP100, Hikaru no Go, Houseki no Kuni, Funger, Tsuritama, GI, R1999, Ranfren, Southpark, Bee n Puppycat, Smiling Friends, JJBA and so on 
 <p align="center">
   <img src="https://64.media.tumblr.com/f0f627aa42b2994bd341af74535e93cd/9307f140e781352d-9f/s2048x3072/1e281482d310ea7c705c46fc193e00059894bfa0.pnj" alt="Project Banner" width="100%">
 </p>
+</br>
 
 
-
+✭ extra: [COCOON 月の翳り星ひとつ](https://trueofvamp.dreamful.org/trump-series/cocoon/) COCOON: upon one of the star (hoshi hitotsu) is a 2019 jpese stageplay written and directed by [Kenichi Suemitsu](https://x.com/suemitsu) as part of the [TRUMP (True of Vamp)](https://trueofvamp.dreamful.org/) gothic fantasy franchise
 
 https://github.com/user-attachments/assets/3310910d-76a1-4b2c-ac0a-4a78bf76c97f
 
+✭ this brilliant edit was made by @[straydawgz_](https://www.tiktok.com/@straydawgz_?_r=1&_t=ZS-9C8C3NNiFio)(ollie :D) on tiktok!/ using with permission 
 
+✭ last but not least, shout out to tiền bối Nhất Tứ vì đã giải đáp và chỉ dẫn cho em🙇 (series kịch này có ý nghĩa lớn đối với mình)
 
+</br> 
 </details>
 
 
 <p align="center"><details>
-  <summary> ＊ MORE INFOR, ART AND STUFF (⁠´•ω•`⁠)！</summary>
+  <summary> ＊ click here for MORE INFOR, MAH ART AND STUFF (⁠´•ω•`⁠)！</summary>
   
   ### "?" section 
 
@@ -47,9 +51,9 @@ https://github.com/user-attachments/assets/3310910d-76a1-4b2c-ac0a-4a78bf76c97f
 
 ╰┈➤ hkvh is my #1 ship (whyd i write this) got both the namecard n the aranara pet in the first global run in taiwan familymart (and some characters chibi birthday prints) hardcore hardcore <img src="https://i.pinimg.com/originals/2c/ed/53/2ced535cb1073906e4d71b2973912c54.png" width="4%" height="4%" alt="Natural"/>
 
-╰┈➤ i just dont feel like labeling myself to anything tbh o shi o fu
+╰┈➤ i just dont feel like labeling myself with anything tbh o shi o fu 
 
-╰┈➤ terrible at introducing, if u find these very random then youre totally right
+╰┈➤ terrible at introducing, if u find these very random then youre totally right !
  
 
 
@@ -100,9 +104,9 @@ old phos drawing (i love phos)
 </details>
 
 <details>
-  <summary>＊ 3RD SECTION (⁠´•ω•`⁠)⁠！</summary>
+  <summary>＊ dont click for the 3RD SECTION (⁠´•ω•`⁠)⁠！</summary>
   
-  ### idk i just want to add this random section 
+  ### idk i just want to add this 
 
 
 ╰┈➤ <a href="https://youtu.be/T1iKBhgZFdE?si=VCE_oNF80233-H-s"> i like old stuff (compact cameras, dead websites, mp3 players, 3Ds,...)</a>
@@ -130,4 +134,5 @@ old phos drawing (i love phos)
 </p>
 </details>
 
-<img width="512" height="512" alt="1000059238" src="https://github.com/user-attachments/assets/3a05b607-c553-4024-ac7d-e1e2b978c51b" />
+
+<img width="100%" height="512" alt="1000059238" src="https://github.com/user-attachments/assets/3a05b607-c553-4024-ac7d-e1e2b978c51b" />
