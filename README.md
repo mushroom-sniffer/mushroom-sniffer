@@ -5,16 +5,15 @@
 
 MUST READ:
  
- ╰┈➤ interact freely !!!
+ ╰┈➤ interact freely! (i rly dont have to state this out but aight aight)
 
- ╰┈➤ u can do whatever u want but please keep in mind that the basic social conduct online is exactly the same as in real life alright ❨≡∀≡❩ゞ just... dont be rude and go aggressive over things on this game
+ ╰┈➤ i dont like putting "dni" in my introduction (atleast not anymore) so lets just stick with the basic ome like: dont be rude and go aggressive over things on this game.. besides i will dodge things myslef<img src="https://64.media.tumblr.com/b08f81a1d901e5373fae31fd3e2e2702/daccc53922d30ec4-1d/s500x750/8d0c981b601739f43a28e9091a06ffa0091645ec.gifv" width="10%" height="35" alt="Natural"/>
 
- 
  ╰┈➤ i enjoy watching ppl, to see if there are ponies that are from my fandoms around; afk is when watching movies or studying
 
 https://github.com/user-attachments/assets/e9fa3763-6a1b-4e33-84d0-8620e1f955c5
 
-<img src="https://64.media.tumblr.com/3af5ad6b31e46abb3e3c818e14e5e669/11213c6c97a38352-17/s250x400/ccabf5f7bab35092cfc411e7541dc4e6f455a760.jpg" width="20%" height="120" alt="Natural"/>
+<img src="https://64.media.tumblr.com/67131e1d8dbc4e412965d67dbcfd2483/daccc53922d30ec4-05/s540x810/8f2449d8106d76680eb862f0da87194c3f7ff4d8.gifv" width="20%" height="120" alt="Natural"/> i sound like a dork writing all these oh lawd
 
 ㅤ ׅ 𝄂𝄚𝅦𝄚𝄞𝅄ㅤ
 <details>
@@ -35,15 +34,15 @@ https://github.com/user-attachments/assets/e9fa3763-6a1b-4e33-84d0-8620e1f955c5
   
   ### "?" section 
 
-╰┈➤ im very cheerful or completely in silence, no in between
+╰┈➤ when youve fixed your sleep schedule that you cant blame lack of sleep on your poor performance communication anymore 
 
-╰┈➤ im a lazy unmotivated artist (which is why im playing the game instead of drawing rn..), pls tell me if youre the same lmao// some of my doodles below ❨≡∀≡❩ゞ ‼️i drew with my finger and on phone, so the resolution is low and the lines arent very clean
+╰┈➤ a lazy ass artist who draws once a blue moon, putting my doodles below 
 
-╰┈➤ hkvh is my #1 ship (whyd i write this)
+╰┈➤ hkvh is my #1 ship (whyd i write this) <img src="https://i.pinimg.com/originals/2c/ed/53/2ced535cb1073906e4d71b2973912c54.png" width="5%" height="10" alt="Natural"/> heh got both the namecard n the aranara pet in the first global run in taiwan familymart (and some characters chibi birthday prints) hardcore! hardcore!
 
-╰┈➤ eng/viet aro ace infp any pronouns yada yada yada
+╰┈➤ i just dont feel like labeling myself to anything tbh o shi o fu
 
-╰┈➤ bad at introducing 
+╰┈➤ terrible at introducing, if u find these very random then youre totally right
 
 <p align="center">
   <img src="https://64.media.tumblr.com/b06210f61df7810e4be2f70cbbcdafec/495d99c3af2c3f20-1c/s1280x1920/d6050a55a88e4db5ade9eaec467489c41c1c209a.jpg" alt="do not take without permission" width="100%">
@@ -80,7 +79,7 @@ https://github.com/user-attachments/assets/e9fa3763-6a1b-4e33-84d0-8620e1f955c5
 <p align="center">
   <img src="https://64.media.tumblr.com/7718d91fa67dcccdc58bc83ad22d1d64/1e5ff629208c7019-52/s1280x1920/a2758dd7245b9f50528bd35f4bef435e6adaba8a.pnj" alt="do not take without permission" width="100%">
 </p>
-old phos drawing (i just love them)
+old phos drawing (i love phos)
 <p align="center">
   <img src="https://64.media.tumblr.com/60358595516ef174d2bf380950f21141/1e5ff629208c7019-b4/s1280x1920/e07df2d1db2a4f9d41c7e56a8dce0e01fe397451.pnj" alt="mehehhehe" width="100%">
 </p>
