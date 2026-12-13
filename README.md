@@ -99,7 +99,10 @@ old phos drawing (i love phos)
 </p>
 - thanks for visiting, folks 
 <p align="center">
-  <img src="https://64.media.tumblr.com/1f8cc46355c12700bc3167c31a00111d/29d30b23ed8b3ecc-23/s500x750/43a4960adb9a9244699bab1e82226f7de2936168.gifv" alt="mehehhehe" width="100%">
+  <img src="https://64.media.tumblr.com/63dd03d6582fd5eba94a7be24d323802/09752728d637c2cf-70/s2048x3072/ed2a230f79a2c9fd41a43757abb78b7cf6e10f9e.jpg" alt="mehehhehe" width="100%">
+</p>
+<p align="center">
+  <img src="https://64.media.tumblr.com/ae16ec306d4864f79e13e9e91c141558/09752728d637c2cf-43/s2048x3072/29c6dff6ad68586cca9f0a62db82b67df33d1752.jpg" alt="mehehhehe" width="100%">
 </p>
 </details>
 
@@ -113,7 +116,7 @@ old phos drawing (i love phos)
 
 ╰┈➤ flickr is peak flickr is goated
 
-<img src="https://64.media.tumblr.com/f69a2c8c50a1f7434fc8130816f7b541/97297f0b2b387de7-0c/s500x750/0600727ad8cf85091c5893eea804ce993f2a6c57.gifv" alt="Alt text description" width="400">
+<img src="https://64.media.tumblr.com/84acd211f9fbaa3f81917345ed59076f/67bbe16e95c810be-1e/s540x810/ba3340cd920229007993aa91ffede5928c3cc14b.gifv" alt="Alt text description" width="400">
 </details>
 </p> 
 
