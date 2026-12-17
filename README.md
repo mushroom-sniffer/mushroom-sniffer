@@ -46,9 +46,9 @@ https://github.com/user-attachments/assets/3310910d-76a1-4b2c-ac0a-4a78bf76c97f
  ## "?" section 
 ╰┈➤ when youve already fixed your sleep schedule so that you cant blame lack of sleep on your poor performance anymore
 
-╰┈➤ a lazy ass artist who draws once a blue moon, putting my doodles below 
+╰┈➤ a lazy ass artist who draws once a blue moon, putting my doodles below tho
 
-╰┈➤ hkvh is my #1 ship (whyd i write this) got both the namecard n the aranara pet in the first global run in taiwan familymart (and some characters chibi birthday prints) hardcore hardcore <img src="https://i.pinimg.com/originals/2c/ed/53/2ced535cb1073906e4d71b2973912c54.png" width="4%" height="4%" alt="Natural"/>
+╰┈➤ hkvh is my #1st ship (whyd i write this) got both the namecard n the aranara pet in the first global run in taiwan familymart (and some characters chibi birthday prints) hardcore hardcore <img src="https://i.pinimg.com/originals/2c/ed/53/2ced535cb1073906e4d71b2973912c54.png" width="4%" height="4%" alt="Natural"/>
 
 ╰┈➤ i just dont feel like labeling myself with anything tbh o shi o fu 
 
