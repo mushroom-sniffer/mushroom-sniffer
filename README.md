@@ -44,7 +44,7 @@ https://github.com/user-attachments/assets/3310910d-76a1-4b2c-ac0a-4a78bf76c97f
   <summary> ＊ click here for MORE INFOR, MAH ART AND STUFF (⁠´•ω•`⁠)！</summary>
  
  ## "?" section 
-╰┈➤ when youve fixed your sleep schedule so that you cant blame lack of sleep on your poor performance communication anymore
+╰┈➤ when youve already fixed your sleep schedule so that you cant blame lack of sleep on your poor performance anymore
 
 ╰┈➤ a lazy ass artist who draws once a blue moon, putting my doodles below 
 
