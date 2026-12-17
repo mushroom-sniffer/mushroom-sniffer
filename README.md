@@ -9,7 +9,7 @@
 
  ╰┈➤ i dont like putting "dni" in my introduction (atleast not anymore) so lets just stick with the basic ome like: dont be rude and go aggressive over things on this game aight.. besides i will dodge things myslef<img src="https://64.media.tumblr.com/20729752243a22dde95b176003d87b35/daccc53922d30ec4-61/s400x600/a6770da2418002b4a941d11b4c8ab1b983544f07.gifv" width="10%" height="35" alt="Natural"/>
 
- ╰┈➤ i enjoy watching ppl, to see if there are ponies that are from my fandoms around; afk is when watching movies or stu*dying* </3 all my homies dont want to play ponytown * stares at grass* 
+ ╰┈➤ i enjoy watching ppl, to see if there are ponies that are from my fds around; afk is when watching movies or stu*dying* </3 all my homies dont want to play ponytown * stares at grass* 
  
 
 https://github.com/user-attachments/assets/e9fa3763-6a1b-4e33-84d0-8620e1f955c5
