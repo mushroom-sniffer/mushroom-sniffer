@@ -129,10 +129,29 @@ old phos drawing (i love phos)
 
 
 <p align="center"><details>
-  <summary> <img src="https://64.media.tumblr.com/4da0324ed9780082fa21305daadeb7e7/a0f09256387601b1-fb/s250x400/8c12adb2b37b9a7c78afd2a04f9f6b880b3cc0b3.gifv" width="20%" height="110" alt="Natural"/> CLICK ON THIS TEXT TO EXPAND YA YA YA (⁠´•ω•`⁠)！ </summary>
+  <summary> <p align="center"> <img src="https://64.media.tumblr.com/4da0324ed9780082fa21305daadeb7e7/a0f09256387601b1-fb/s250x400/8c12adb2b37b9a7c78afd2a04f9f6b880b3cc0b3.gifv" width="20%" height="110" alt="Natural"/> CLICK ON THIS TEXT TO EXPAND YA YA YA (⁠´•ω•`⁠)！<img src="https://64.media.tumblr.com/4da0324ed9780082fa21305daadeb7e7/a0f09256387601b1-fb/s250x400/8c12adb2b37b9a7c78afd2a04f9f6b880b3cc0b3.gifv" width="20%" height="110" alt="Natural"/></p> </summary>
+</br>
+ 
+## ✭ i like stamps so i made these in my free time, F2U ^_^
+<p align="center"><img src="https://64.media.tumblr.com/78bf1e20a95a6d7e29e4297e4253aa21/4ae319fef2dc1009-75/s100x200/9fd28bdea33cc6864ec123ded353a54aa200237b.gifv" width="120" height="80" alt="cocoon moon"/> <img src="https://64.media.tumblr.com/34435791fbe39de4740a4735629eff0f/3279277d66b95920-48/s100x200/c7598dba2f0a7e28ec88dd39325f0cdbd90276e1.gifv" width="120" height="80" alt="cocoon moon 2"/></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 </br>
-hello, 1/4 were mine, the rest were collected on tumblr :-D im very thankful for these stamps
+
+## ✭ collection (1/4 is mine, the rest were collected on tumblr :-D im very thankful for these stamps)
 </br> 
 
  
