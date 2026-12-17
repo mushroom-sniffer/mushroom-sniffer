@@ -128,7 +128,7 @@ old phos drawing (i love phos)
 
 
 <p align="center"><details>
-  <summary> <p align="center"> <img src="https://64.media.tumblr.com/4da0324ed9780082fa21305daadeb7e7/a0f09256387601b1-fb/s250x400/8c12adb2b37b9a7c78afd2a04f9f6b880b3cc0b3.gifv" width="20%" height="110" alt="Natural"/> CLICK ON THIS TEXT TO EXPAND YA YA YA (⁠´•ω•`⁠)！<img src="https://64.media.tumblr.com/4da0324ed9780082fa21305daadeb7e7/a0f09256387601b1-fb/s250x400/8c12adb2b37b9a7c78afd2a04f9f6b880b3cc0b3.gifv" width="20%" height="110" alt="Natural"/></p> </summary>
+  <summary> <p align="center"> <img src="https://64.media.tumblr.com/4da0324ed9780082fa21305daadeb7e7/a0f09256387601b1-fb/s250x400/8c12adb2b37b9a7c78afd2a04f9f6b880b3cc0b3.gifv" width="20%" height="110" alt="Natural"/> CLICK ON THIS TEXT TO EXPAND (⁠´•ω•`⁠)！<img src="https://64.media.tumblr.com/4da0324ed9780082fa21305daadeb7e7/a0f09256387601b1-fb/s250x400/8c12adb2b37b9a7c78afd2a04f9f6b880b3cc0b3.gifv" width="20%" height="110" alt="Natural"/></p> </summary>
 </br>
  
 <p align="center"> ✭ i like stamps so i made these in my free time, storing them here, mostly gif, F2U ^_^ </p>
